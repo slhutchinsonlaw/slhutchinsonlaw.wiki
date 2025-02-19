@@ -1,10 +1,9 @@
-“A debt defense attorney may assist if you have trouble determining whether you owe the money. They have extensive knowledge of how the laws of Texas affect your creditors. They may be able to speed up the settlement of an ongoing litigation or it shortly.”
+“**A debt defense attorney may assist if you have trouble determining whether you owe the money. They have extensive knowledge of how the laws of Texas affect your creditors. They may be able to speed up the settlement of an ongoing litigation or it shortly.**”
 
 ![](https://miro.medium.com/v2/resize:fit:640/format:webp/1*pG7Z14EWY94Afc3RCEHBFQ.jpeg)
-
 Debt collection might be a brutal process. The Texas government may file a lawsuit against you. Never fear if a large debt-collecting firm files suit against you. An individual's defense strategy should begin with familiarity with the legal system. You need to weigh all of your possibilities thoroughly before making that choice. However, you may find relief with a Houston Credit Card Debt Lawsuit Attorney who offers no-cost case evaluations.
  
-> > > > > > > > > > > > > > > > > > > > > > > **Working Together with Your Lawyer to Resolve Credit Card Debt**
+**Working Together with Your Lawyer to Resolve Credit Card Debt**
 
 The "discovery" phase will begin after this question is answered. The parties involved in the debt communicate specifics with one another. Your credit card debt attorney will request documents such as account statements and documents from the collection agency from the bill collector. 
 
