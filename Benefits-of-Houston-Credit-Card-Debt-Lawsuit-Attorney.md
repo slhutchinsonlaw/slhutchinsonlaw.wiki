@@ -4,7 +4,7 @@
 
 Debt collection might be a brutal process. The Texas government may file a lawsuit against you. Never fear if a large debt-collecting firm files suit against you. An individual's defense strategy should begin with familiarity with the legal system. You need to weigh all of your possibilities thoroughly before making that choice. However, you may find relief with a Houston Credit Card Debt Lawsuit Attorney who offers no-cost case evaluations.
  
-**Working Together with Your Lawyer to Resolve Credit Card Debt**
+**Working Together with your Lawyer to Resolve Credit Card Debt**
 
 The "discovery" phase will begin after this question is answered. The parties involved in the debt communicate specifics with one another. Your credit card debt attorney will request documents such as account statements and documents from the collection agency from the bill collector. 
 
@@ -20,7 +20,7 @@ The debt collector must provide proof. They must persuade the court that you owe
 
 It is the responsibility of your debt lawyer to dispute these assertions whenever feasible. You should anticipate that they will challenge your arguments, examine their evidence critically, and perhaps question their witnesses. Everything you did to get ready for the trial was worthwhile.
 
-**Save Yourself the Trouble of Going to Court Over your Credit Card Debt**
+**Save yourself the Trouble of going to Court over your Credit Card Debt**
 
 Before the charge-off period begins and your creditor transfers the account to a collection agency, you should settle all your debts. And therefore, you must initiate measures to lower your debt.
 
